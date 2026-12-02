@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Gaming through the ages</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="wrap">
+
+      <header>
+
+        <h1>Gaming through the ages</h1>
+
+        <nav>
+          <a href="index.html">Home</a>
+          <a href="game.html" class="current">Game</a>
+          <a href="sources.html">Sources</a>
+        </nav>
+
+      </header>
+
+      <main>
+      
+        <div id="stage"></div>
+
+        <div class="controls">
+          <button class="button" onclick="restart()">Restart</button>
+          <button class="button" onclick="goFullscreen()">Full screen</button>
+        </div>
+
+
+      </main>
+
+     
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.4/p5.min.js"></script>
+      
+      <script src="game.js"></script>
+      
+      <script>
+        function goFullscreen() {
+          document.getElementById("stage").requestFullscreen();
+        }
+      </script>
+
+    </div>
+  </body>
+</html>
